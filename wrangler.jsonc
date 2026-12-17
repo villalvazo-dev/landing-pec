@@ -1,0 +1,8 @@
+// Configuración de Cloudflare Workers: publica la carpeta public/ como sitio estático.
+{
+  "name": "landing-pec",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./public"
+  }
+}
