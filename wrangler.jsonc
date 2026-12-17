@@ -2,7 +2,11 @@
 {
   "name": "landing-pec",
   "compatibility_date": "2026-12-16",
+  // Solo el video pasa por src/worker.js, para responderlo por pedazos (lo exige Safari).
+  "main": "src/worker.js",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/*.mp4"]
   }
 }
